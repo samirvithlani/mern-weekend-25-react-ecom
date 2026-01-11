@@ -1,34 +1,43 @@
 import { createBrowserRouter, RouterProvider } from "react-router-dom";
 import { HeaderComponnet } from "../components/header/HeaderComponnet";
+import { TransactionComponent } from "../components/TransactionComponent";
+import ProtectedRoutes from "../components/ProtectedRoutes";
 
 const router = createBrowserRouter([
+  {
+    path: "/login",
+    element: <h1>LOGIN</h1>,
+  },
+  {
+    path: "/user",
+    element: <HeaderComponnet />,
+    children: [
+      {
+        path: "shop",
+        element: <h1>SHOP COMPONNET</h1>,
+      },
+      {
+        path: "trasaction",
+        element: (
+          <ProtectedRoutes roles={["user"]}>
+            <TransactionComponent />
+          </ProtectedRoutes>
+        ),
+      },
+    ],
+  },
 
-    {
-        path:"/login",
-        element:<h1>LOGIN</h1>
-    },
-    {
-        path:"/user",
-        element:<HeaderComponnet/>,
-        children:[
-            {
-                path:"shop",
-                element:<h1>SHOP COMPONNET</h1>
-            }
-        ]
-    },
-    {
-        path:"/admin",
-        element:<h1>ADMIN NAVBAR</h1>,
-        children:[]
-
-    }
-
-
-])
-const AppRoutes = ()=>{
-    return <>
-        <RouterProvider router={router}></RouterProvider>
+  {
+    path: "/admin",
+    element: <h1>ADMIN NAVBAR</h1>,
+    children: [],
+  },
+]);
+const AppRoutes = () => {
+  return (
+    <>
+      <RouterProvider router={router}></RouterProvider>
     </>
-}
-export default AppRoutes
+  );
+};
+export default AppRoutes;
