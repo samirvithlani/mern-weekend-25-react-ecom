@@ -30,7 +30,12 @@ const router = createBrowserRouter([
   {
     path: "/admin",
     element: <h1>ADMIN NAVBAR</h1>,
-    children: [],
+    children: [
+        {
+            path:"",
+            element:<h1>ADMIN DASHBOARD</h1>
+        }
+    ],
   },
 ]);
 const AppRoutes = () => {

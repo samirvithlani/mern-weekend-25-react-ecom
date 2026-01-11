@@ -7,3 +7,13 @@ npm install tailwindcss @tailwindcss/vite
  @import "tailwindcss";
 
  index.css file must import in main.jsx
+
+
+
+
+ login componnet: dummy data:
+ email password --> role "admin" -->
+ adminSidebar : out;et
+
+ adminDashboard : url ""
+
