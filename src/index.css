@@ -1,6 +1,17 @@
 @import "tailwindcss";
 
-
+:root{
+  --primary:0 0 255;
+  --secondary:0 255 0;
+  --bg:255 255 255;
+  --text:17 24 39;
+}
+.dark{
+  --primary:147 197 253;
+  --secondary:52 211 153;
+  --bg:17 24 39;
+  --text:255 255 255;
+}
 /* your custom css below if needed */
 
 
