@@ -1,7 +1,8 @@
 import { createBrowserRouter, RouterProvider } from "react-router-dom";
-import { HeaderComponnet } from "../components/header/HeaderComponnet";
+import  HeaderComponnet from "../components/header/HeaderComponnet";
 import { TransactionComponent } from "../components/TransactionComponent";
 import ProtectedRoutes from "../components/ProtectedRoutes";
+import { ProductComponent } from "../components/ProductComponent";
 
 const router = createBrowserRouter([
   {
@@ -15,6 +16,10 @@ const router = createBrowserRouter([
       {
         path: "shop",
         element: <h1>SHOP COMPONNET</h1>,
+      },
+      {
+        path:"products",
+        element:<ProductComponent/>
       },
       {
         path: "trasaction",

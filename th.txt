@@ -17,3 +17,29 @@ npm install tailwindcss @tailwindcss/vite
 
  adminDashboard : url ""
 
+light card
+dark card
+
+color,text color,hover effect border, color, 
+
+
+props: parent componnet child --> props
+context: --> parent --> all child
+
+parent child realtion : state management tool redux
+
+redux tool kit:
+
+store:
+reducer
+action
+distaptch
+
+lifecycle
+
+npm install @reduxjs/toolkit
+npm install react-redux
+
+server start ---> main.jsx -> store init --> reducer int
+
+slicing --> export --> actions[addtocart,remove...] reducer
