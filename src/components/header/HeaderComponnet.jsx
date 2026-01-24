@@ -1,8 +1,15 @@
 import React, { useState } from "react";
+import { useSelector } from "react-redux";
 import { NavLink, Link, Outlet } from "react-router-dom";
 
 const HeaderComponnet = () => {
   const [isOpen, setIsOpen] = useState(false);
+
+  const state = useSelector((state)=>state)
+  console.log("state",state)
+  console.log("cart",state.cart)
+  console.log("cart array",state.cart.cart)
+
 
   const toggleMenu = () => {
     setIsOpen(!isOpen);
@@ -13,6 +20,7 @@ const HeaderComponnet = () => {
     { name: "products", path: "products" },
     { name: "Services", path: "/services" },
     { name: "Contact", path: "/contact" },
+    
   ];
 
   return (
@@ -43,11 +51,13 @@ const HeaderComponnet = () => {
               >
                 {link.name}
               </NavLink>
+              
             ))}
             {/* CTA Button */}
             <button className="bg-primary text-white px-5 py-2 rounded-lg font-medium hover:opacity-90 transition-opacity">
               Get Started
             </button>
+            cart {state.cart.cart.length}
           </div>
 
           {/* Mobile Menu Button (Hamburger) */}
