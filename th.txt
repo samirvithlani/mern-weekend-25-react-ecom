@@ -43,3 +43,12 @@ npm install react-redux
 server start ---> main.jsx -> store init --> reducer int
 
 slicing --> export --> actions[addtocart,remove...] reducer
+
+
+middleware: api data store:
+persisatance storage:
+
+remove from cart:
+bank componnet: global balance
+
+thunk

@@ -15,9 +15,14 @@ const cartSlice = createSlice({
     addToCart: (state, action) => {
       console.log("state...", state.cart);
       console.log("action", action);
+      
         //business logic
         state.cart.push(action.payload) //product object
     },
+    removeFromCart:(state,action)=>{
+      //logic
+      //hint use filter. compare id..
+    }
   },
 });
 //2 things will export
