@@ -52,3 +52,5 @@ remove from cart:
 bank componnet: global balance
 
 thunk
+
+PURGE : to remove data from persist storage...
